@@ -1,0 +1,9 @@
+#!/bin/sh
+#
+# Execute tests for the shared library
+#
+
+CUR_DIR=`pwd`
+cd build/shared
+make test
+cd ${CUR_DIR}

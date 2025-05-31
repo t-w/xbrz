@@ -1,0 +1,8 @@
+
+
+#https://blog.feabhas.com/2021/07/cmake-part-2-release-and-debug-builds/
+#cmake -DENABLE_TESTS:BOOL=ON
+cmake \
+      -B build/debug -S . \
+      -DCMAKE_BUILD_TYPE=DEBUG \
+      -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON

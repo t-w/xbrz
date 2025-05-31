@@ -1,0 +1,9 @@
+#!/bin/sh
+#
+# Execute tests for the static library
+#
+
+CUR_DIR=`pwd`
+cd build/static
+make test
+cd ${CUR_DIR}
