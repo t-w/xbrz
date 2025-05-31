@@ -2,6 +2,11 @@
 |Changelog|
 ===========
 
+xBRZ 1.5 [2017-08-07]
+---------------------
+Added RGB conversion routines
+
+
 xBRZ 1.4 [2015-07-25]
 ---------------------
 Added 6xBRZ scaler
