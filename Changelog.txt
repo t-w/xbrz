@@ -2,11 +2,17 @@
 |Changelog|
 ===========
 
+xBRZ 1.7 [2019-07-04]
+---------------------
+Fixed asymmetric color distance
+New parameter: "Center direction bias"
+
+
 xBRZ 1.6 [2018-02-27]
 ---------------------
 Added bilinear scaling
-Updated license info
 Option to skip color buffer creation
+Updated license info
 
 
 xBRZ 1.5 [2017-08-07]
