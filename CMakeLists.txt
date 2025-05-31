@@ -24,9 +24,9 @@ set_property(TARGET xbrz PROPERTY CXX_EXTENSIONS Off)
 
 set_target_properties ( xbrz PROPERTIES
   PUBLIC_HEADER "xbrz.h;xbrz_config.h;xbrz_tools.h"
-#  VERSION ${CMAKE_PROJECT_VERSION}
-  VERSION 1.8
-#  SOVERSION ${PROJECT_VERSION_MAJOR}
+  VERSION ${CMAKE_PROJECT_VERSION}
+#  VERSION 1.8
+  SOVERSION ${PROJECT_VERSION_MAJOR}
 )
 
 target_include_directories ( xbrz
@@ -38,6 +38,8 @@ target_include_directories ( xbrz
 
 #target_link_libraries ( xbrz ${SDL_LIBRARIES} )
 #target_link_libraries ( xbrz m )
+
+include( GNUInstallDirs )
 
 install ( TARGETS xbrz
   LIBRARY

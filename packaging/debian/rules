@@ -1,0 +1,20 @@
+#!/usr/bin/make -f
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DBUILD_SHARED_LIBS:BOOL=ON \
+            -DCMAKE_C_FLAGS="-O2" \
+            -DCMAKE_CXX_FLAGS="-O2"
+
+# Optimize for the architecture where it is built
+#	dh_auto_configure -- -DBUILD_SHARED_LIBS:BOOL=ON \
+#            -DCMAKE_C_FLAGS="-march=native -O2" \
+#            -DCMAKE_CXX_FLAGS="-march=native -O2"
+
+# Optimize for a specific architecture (an example):
+#	dh_auto_configure -- -DBUILD_SHARED_LIBS:BOOL=ON \
+#            -DCMAKE_C_FLAGS="-march=bonnell -O2" \
+#            -DCMAKE_CXX_FLAGS="-march=bonnell -O2"
+
+%:
+	dh $@ --buildsystem=cmake
+

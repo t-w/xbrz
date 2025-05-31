@@ -1,0 +1,8 @@
+libxbrz for Debian
+---------------------
+
+The source package is being created from the same directory, excluding
+files for Debian (ie. debian/ directory).
+
+
+ -- Tomasz Wolak <tomas.wolak@gmail.com>  Sat, 31 May 2025 18:29:48 +0100

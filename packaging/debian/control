@@ -1,0 +1,37 @@
+Source: libxbrz
+Section: libs
+Priority: optional
+Maintainer: t-m <tomas.wolak@gmail.com>
+Build-Depends: cmake (>= 3.15),
+               debhelper (>= 11)
+Standards-Version: 4.3.0
+Homepage: https://sourceforge.net/projects/xbrz
+Vcs-Git: https://gitlab.com/t-m/xbrz.git
+Vcs-Browser: https://gitlab.com/t-m/xbrz/tree/master
+
+Package: libxbrz-0
+Architecture: any
+Multi-Arch: same
+Section: libs
+Depends: ${shlibs:Depends},
+         ${misc:Depends}
+Pre-Depends: ${misc:Pre-Depends}
+Description: xBRZ a high-quality image upscaling filter - shared library
+ xBRZ is a high-quality image upscaling filter for creating beautiful HD
+ representations from low-resolution images. 
+ .
+ This package contains the shared library.
+
+Package: libxbrz-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: libxbrz-0 (= ${binary:Version}),
+         libxbrz-dev,
+         ${misc:Depends}
+Pre-Depends: ${misc:Pre-Depends}
+Description: xBRZ a high-quality image upscaling filter - shared library
+ xBRZ is a high-quality image upscaling filter for creating beautiful HD
+ representations from low-resolution images. 
+ .
+ This package contains the development files.
