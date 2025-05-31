@@ -2,6 +2,13 @@
 |Changelog|
 ===========
 
+xBRZ 1.6 [2018-02-27]
+---------------------
+Added bilinear scaling
+Updated license info
+Option to skip color buffer creation
+
+
 xBRZ 1.5 [2017-08-07]
 ---------------------
 Added RGB conversion routines
