@@ -2,7 +2,7 @@
 cmake_minimum_required( VERSION 3.25 )
 
 project ( xbrz
-    VERSION      1.8
+    VERSION      1.9
     DESCRIPTION  "XBRZ"
     HOMEPAGE_URL "https://sourceforge.net/projects/xbrz/"
     LANGUAGES    CXX
