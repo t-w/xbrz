@@ -3,11 +3,11 @@ Upstream-Name: xbrz
 Source: https://gitlab.com/t-m/xbrz
 
 Files: *
-Copyright: 2025 Tomasz Wolak <tomas.wolak@gmail.com>
+Copyright: 2025-2026 Tomasz Wolak <tomas.wolak@gmail.com>
 License: LGPL-2+, GPL3
 
 Files: *.c *.h
-Copyright: 2012-2019 Zenju <zenju AT gmx DOT de>
+Copyright: 2012-2026 Zenju <zenju AT gmx DOT de>
 License: GPL3
 
 License: LGPL-2+
