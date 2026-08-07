@@ -2,6 +2,6 @@ usr/include/xbrz/*.h
 #usr/lib/*/*.a
 #usr/lib/*/*.la
 usr/lib/*/*.so
-#usr/lib/*/pkgconfig/
+usr/lib/*/pkgconfig/
 #usr/share/pkgconfig/*.pc
 

@@ -50,3 +50,16 @@ install ( TARGETS xbrz
 #    DESTINATION "${CMAKE_INSTALL_INCLUDEDIR}/xbrz"
     DESTINATION FALSE
 )
+
+# pkg-config config. generation (.pc)
+configure_file(
+    xbrz.pc.in
+    xbrz.pc
+    @ONLY
+)
+
+# ... and installation
+install(
+    FILES "${CMAKE_CURRENT_BINARY_DIR}/xbrz.pc"
+    DESTINATION "${CMAKE_INSTALL_LIBDIR}/pkgconfig"
+)
